@@ -4,9 +4,11 @@ An open-data check on one measure of walking stability, carried out with an AI r
 
 **Short answer:** not reliably, with this measure and these data. The result moved with analysis settings, and the most promising lead did not hold up in a second group.
 
-- [Plain-language summary](https://cbmca.github.io/portfolio/open-data-falls/)
-- [Full write-up with references](docs/paper.html)
+- Plain-language summary: `docs/index.html` ([picture below](#preview))
+- Full write-up with references: `docs/paper.html`
 - [Analysis plan, with deviations](analysis/PLAN.md)
+
+**To read the pages:** GitHub shows HTML files as code. Choose **Code → Download ZIP**, unzip, and open `docs/index.html` in a browser.
 
 **Status:** a working draft. Not peer reviewed. Prepared with AI assistance.
 
@@ -59,3 +61,9 @@ The original experiments were not repeated. Sensor position, walking surface and
 ## Licence
 
 Code: MIT. Text and figures: CC BY 4.0. See [LICENSE](LICENSE).
+
+## Preview
+
+A still picture of the summary page. The downloaded version is interactive.
+
+![The plain-language summary page](docs/preview.png)
