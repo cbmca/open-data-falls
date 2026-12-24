@@ -1,0 +1,7 @@
+long_4_10  ap  n=64 fallers=26 AUC=0.468 CI=0.32-0.62 p=0.667 p_x6=1.000 median faller=0.021 non=0.021
+long_4_10  ml  n=64 fallers=26 AUC=0.657 CI=0.51-0.80 p=0.035 p_x6=0.208 median faller=0.035 non=0.025
+long_4_10  v   n=64 fallers=26 AUC=0.480 CI=0.34-0.63 p=0.790 p_x6=1.000 median faller=0.028 non=0.033
+short_0_1  ap  n=64 fallers=26 AUC=0.647 CI=0.50-0.78 p=0.048 p_x6=0.289 median faller=0.998 non=0.961
+short_0_1  ml  n=64 fallers=26 AUC=0.569 CI=0.42-0.71 p=0.356 p_x6=1.000 median faller=0.526 non=0.498
+short_0_1  v   n=64 fallers=26 AUC=0.540 CI=0.39-0.69 p=0.589 p_x6=1.000 median faller=0.937 non=0.933
+excluded entirely: ['FL014', 'FL015']

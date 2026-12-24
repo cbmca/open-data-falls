@@ -1,0 +1,50 @@
+people analysed: 69 fallers: 29
+settings: 192 | n per setting 64 to 69
+AUC            median 0.526, range 0.373 to 0.657
+AUC adjusted   median 0.534, range 0.392 to 0.690
+share of settings with fallers higher: 0.583
+share with |AUC-0.5| >= 0.1: 0.198
+permutation (observed extreme, 95th pct of chance, p): 0.157 0.243 0.7671
+
+influence of each choice
+ direction     0.136
+signal        0.082
+strides       0.069
+delay         0.067
+dim           0.045
+fit window    0.030
+
+median AUC by level
+fit
+long_2_6      0.466
+long_4_10     0.480
+short_0_05    0.548
+short_0_1     0.575
+direction
+ap    0.527
+ml    0.534
+v     0.492
+signal
+acceleration    0.509
+velocity        0.532
+dim
+5    0.522
+7    0.530
+delay
+ami      0.522
+fixed    0.527
+strides
+30    0.525
+50    0.532
+
+reference setting
+       fit direction  n   auc  auc_adjusted
+long_4_10        ap 64 0.468         0.501
+long_4_10        ml 64 0.657         0.690
+long_4_10         v 64 0.480         0.495
+short_0_1        ap 64 0.647         0.661
+short_0_1        ml 64 0.569         0.605
+short_0_1         v 64 0.540         0.558
+
+stride time CV: AUC 0.482 n=68
+lab walks: n 67 | median 0.491, range 0.363 to 0.602

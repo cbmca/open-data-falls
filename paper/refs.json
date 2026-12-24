@@ -1,0 +1,216 @@
+{
+ "10.1016/j.jbiomech.2010.02.003": {
+  "authors": [
+   "McAndrew PM",
+   "Dingwell JB",
+   "Wilken JM"
+  ],
+  "title": "Walking variability during continuous pseudo-random oscillations of the support surface and visual field",
+  "journal": "Journal of Biomechanics",
+  "year": 2010,
+  "volume": "43",
+  "page": "1470-1475"
+ },
+ "10.1016/j.jbiomech.2010.11.007": {
+  "authors": [
+   "McAndrew PM",
+   "Wilken JM",
+   "Dingwell JB"
+  ],
+  "title": "Dynamic stability of human walking in visually and mechanically destabilizing environments",
+  "journal": "Journal of Biomechanics",
+  "year": 2011,
+  "volume": "44",
+  "page": "644-649"
+ },
+ "10.1016/j.jbiomech.2011.12.027": {
+  "authors": [
+   "McAndrew Young PM",
+   "Wilken JM",
+   "Dingwell JB"
+  ],
+  "title": "Dynamic margins of stability during human walking in destabilizing environments",
+  "journal": "Journal of Biomechanics",
+  "year": 2012,
+  "volume": "45",
+  "page": "1053-1059"
+ },
+ "10.1016/0167-2789(93)90009-P": {
+  "authors": [
+   "Rosenstein MT",
+   "Collins JJ",
+   "De Luca CJ"
+  ],
+  "title": "A practical method for calculating largest Lyapunov exponents from small data sets",
+  "journal": "Physica D: Nonlinear Phenomena",
+  "year": 1993,
+  "volume": "65",
+  "page": "117-134"
+ },
+ "10.1016/j.jbiomech.2012.05.039": {
+  "authors": [
+   "Sinitksi EH",
+   "Terry K",
+   "Wilken JM",
+   "Dingwell JB"
+  ],
+  "title": "Effects of perturbation magnitude on dynamic stability when walking in destabilizing environments",
+  "journal": "Journal of Biomechanics",
+  "year": 2012,
+  "volume": "45",
+  "page": "2084-2091"
+ },
+ "10.1016/j.gaitpost.2012.05.016": {
+  "authors": [
+   "Toebes MJ",
+   "Hoozemans MJ",
+   "Furrer R",
+   "Dekker J",
+   "van Die\u00ebn JH"
+  ],
+  "title": "Local dynamic stability and variability of gait are associated with fall history in elderly subjects",
+  "journal": "Gait &amp; Posture",
+  "year": 2012,
+  "volume": "36",
+  "page": "527-531"
+ },
+ "10.1177/1545968313491004": {
+  "authors": [
+   "Weiss A",
+   "Brozgol M",
+   "Dorfman M",
+   "Herman T",
+   "Shema S",
+   "Giladi N",
+   "Hausdorff JM"
+  ],
+  "title": "Does the Evaluation of Gait Quality During Daily Life Provide Insight Into Fall Risk? A Novel Approach Using 3-Day Accelerometer Recordings",
+  "journal": "Neurorehabil Neural Repair",
+  "year": 2013,
+  "volume": "27",
+  "page": "742-752"
+ },
+ "10.1155/2015/402596": {
+  "authors": [
+   "Ihlen EAF",
+   "Weiss A",
+   "Helbostad JL",
+   "Hausdorff JM"
+  ],
+  "title": "The Discriminant Value of Phase-Dependent Local Dynamic Stability of Daily Life Walking in Older Adult Community-Dwelling Fallers and Nonfallers",
+  "journal": "BioMed Research International",
+  "year": 2015,
+  "volume": "2015",
+  "page": "1-11"
+ },
+ "10.1016/j.jbiomech.2016.03.019": {
+  "authors": [
+   "Ihlen EA",
+   "Weiss A",
+   "Beck Y",
+   "Helbostad JL",
+   "Hausdorff JM"
+  ],
+  "title": "A comparison study of local dynamic stability measures of daily life walking in older adult community-dwelling fallers and non-fallers",
+  "journal": "Journal of Biomechanics",
+  "year": 2016,
+  "volume": "49",
+  "page": "1498-1503"
+ },
+ "10.1371/journal.pone.0158623": {
+  "authors": [
+   "van Schooten KS",
+   "Pijnappels M",
+   "Rispens SM",
+   "Elders PJM",
+   "Lips P",
+   "Daffertshofer A",
+   "Beek PJ",
+   "van Die\u00ebn JH"
+  ],
+  "title": "Daily-Life Gait Quality as Predictor of Falls in Older People: A 1-Year Prospective Cohort Study",
+  "journal": "PLoS ONE",
+  "year": 2016,
+  "volume": "11",
+  "page": "e0158623"
+ },
+ "10.1016/j.jamda.2024.105107": {
+  "authors": [
+   "Zhang Y",
+   "Weijer RH",
+   "van Schooten KS",
+   "Bruijn SM",
+   "Pijnappels M"
+  ],
+  "title": "External Validation and Further Exploration of Fall Prediction Models Based on Questionnaires and Daily-Life Trunk Accelerometry",
+  "journal": "Journal of the American Medical Directors Association",
+  "year": 2024,
+  "volume": "25",
+  "page": "105107"
+ },
+ "10.1371/journal.pone.0197091": {
+  "authors": [
+   "Bizovska L",
+   "Svoboda Z",
+   "Janura M",
+   "Bisi MC",
+   "Vuillerme N"
+  ],
+  "title": "Local dynamic stability during gait for predicting falls in elderly people: A one-year prospective study",
+  "journal": "PLoS ONE",
+  "year": 2018,
+  "volume": "13",
+  "page": "e0197091"
+ },
+ "10.1016/j.jbiomech.2014.10.006": {
+  "authors": [
+   "Yang F",
+   "Pai YC"
+  ],
+  "title": "Can stability really predict an impending slip-related fall among older adults?",
+  "journal": "Journal of Biomechanics",
+  "year": 2014,
+  "volume": "47",
+  "page": "3876-3881"
+ },
+ "10.1016/j.gaitpost.2018.03.011": {
+  "authors": [
+   "Qiao M",
+   "Truong KN",
+   "Franz JR"
+  ],
+  "title": "Does local dynamic stability during unperturbed walking predict the response to balance perturbations? An examination across age and falls history",
+  "journal": "Gait &amp; Posture",
+  "year": 2018,
+  "volume": "62",
+  "page": "80-85"
+ },
+ "10.1016/j.gaitpost.2017.12.016": {
+  "authors": [
+   "Mehdizadeh S"
+  ],
+  "title": "The largest Lyapunov exponent of gait in young and elderly individuals: A systematic review",
+  "journal": "Gait &amp; Posture",
+  "year": 2018,
+  "volume": "60",
+  "page": "241-250"
+ },
+ "10.1038/s44360-026-00096-z": {
+  "authors": [
+   "Pollard T",
+   "Moody BE",
+   "Lehman LwH",
+   "Gow BJ",
+   "Fernandes C",
+   "Xie C",
+   "Johnson A",
+   "Mark RG",
+   "Heldt T"
+  ],
+  "title": "PhysioNet as a global platform for biomedical research",
+  "journal": "Nat. Health",
+  "year": 2026,
+  "volume": "1",
+  "page": "792-795"
+ }
+}
